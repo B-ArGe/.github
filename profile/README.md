@@ -36,7 +36,8 @@ Topluluğa dahil olmak için elinde ille de bitmiş bir proje olması gerekmez; 
 ---
 
 ### Katılım ve İletişim
-Bir fikri tartışmaya açmak, deney günlüğü paylaşmak, çalışmanı vitrine önermek veya ortak bir deney başlatmak için **Discussions** sekmesini kullanabilir ya da doğrudan ulaşabilirsin:
+Bir fikri tartışmaya açmak, deney günlüğü paylaşmak, çalışmanı vitrine önermek veya ortak bir deney başlatmak için [**Discussions**](https://github.com/orgs/B-ArGe/discussions) sekmesini kullanabilir ya da doğrudan ulaşabilirsin:
 
-- **E-posta:** iletisim.barge@gmail.com
+- **LinkedIn:** [B-ArGe](https://www.linkedin.com/company/b-arge)
 - **X (Twitter):** [@BagimsizARGE](https://x.com/BagimsizARGE)
+- **E-posta:** iletisim.barge@gmail.com
